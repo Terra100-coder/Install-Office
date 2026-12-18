@@ -1,6 +1,6 @@
 ## Download Microsoft 365 (formely Office 365) & Microsoft Office 2024 LTSC with PowerShell
 
-## How-to
+## How-to 
 
 [How-to](https://github.com/user-attachments/assets/a817fa3b-d41f-46af-9386-cae939628cdb)
 
